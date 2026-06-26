@@ -1,0 +1,19 @@
+{
+  "total_tweets": 50,
+  "sentiment_distribution": {
+    "支持": 18,
+    "反对": 19,
+    "中立": 2,
+    "error": 2,
+    "": 9
+  },
+  "policy_areas_distribution": {
+    "军事": 1,
+    "社会": 5,
+    "": 9,
+    "其他": 3,
+    "外交": 6,
+    "政治": 19,
+    "经济": 7
+  }
+}

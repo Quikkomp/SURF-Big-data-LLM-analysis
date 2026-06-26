@@ -1,0 +1,83 @@
+{
+  "total": 100,
+  "sentiment_distribution": {
+    "support": 85,
+    "oppose": 8,
+    "unclear": 1,
+    "error": 2,
+    "neutral": 4
+  },
+  "topic_distribution": {
+    "election": 94,
+    "economic": 2,
+    "other": 3,
+    "media": 1
+  },
+  "sample_results": [
+    {
+      "name": "J Marcus",
+      "handle": "@Txu4547",
+      "timestamp": "2026-06-24T10:30:25.000Z",
+      "content": "Former Olympian arrested for allegedly vandalizing newly renovated Lincoln Memorial Reflecting Pool #News #americafirst #Trump #MakeAmericaGreatAgain #MAGA",
+      "likes": "0",
+      "retweets": "0",
+      "tweet_link": "https://x.com/Txu4547/status/2069729855462166946",
+      "sentiment": "support",
+      "topic": "election",
+      "summary": "Former Olympian arrested for allegedly vandalizing newly renovated Lincoln Memorial Reflecting Pool #News #americafirst #Trump #Make America Great Again #MAGA.",
+      "reason": "The tweet discusses an arrest related to the election of 2017, specifically mentioning the controversial incident involving the Lincoln Memorial Reflecting Pool and the American flag."
+    },
+    {
+      "name": "NewG",
+      "handle": "@newGindia",
+      "timestamp": "2026-06-24T10:30:06.000Z",
+      "content": "अमेरिका के पूर्व राष्ट्रपति डोनाल्ड ट्रंप ने एक जनसभा के दौरान ट्रांसजेंडर एथलीटों को लेकर टिप्पणी की। अपने संबोधन में उन्होंने इस मुद्दे पर अभिनय करते हुए अपनी राय रखी, जिसके बाद उनका यह वीडियो सोशल मीडिया पर तेजी से वायरल हो गया।#Trump #DonaldTrump #BreakingNews #Viral",
+      "likes": "0",
+      "retweets": "0",
+      "tweet_link": "https://x.com/newGindia/status/2069729772289352029",
+      "sentiment": "support",
+      "topic": "election",
+      "summary": "One tweet about Trump's election campaign is provided.",
+      "reason": "The tweet discusses Trump's election-related comments and the context surrounding his campaign."
+    },
+    {
+      "name": "RT en français",
+      "handle": "@RTenfrancais",
+      "timestamp": "2026-06-24T10:30:00.000Z",
+      "content": "Trump cible les pétroliers Donald #Trump accuse les grandes compagnies pétrolières de maintenir des prix trop élevés à la pompe, malgré la baisse du coût du pétrole.",
+      "likes": "0",
+      "retweets": "0",
+      "tweet_link": "https://x.com/RTenfrancais/status/2069729748427710736",
+      "sentiment": "support",
+      "topic": "economic",
+      "summary": "Trump accused petroliaries of raising prices too high, despite lower costs of fuel. The tweet criticized the companies for maintaining inflated prices despite reduced production costs.",
+      "reason": "The tweet criticized petroliaries for raising prices despite lower costs due to Trump's accusations."
+    },
+    {
+      "name": "Khabargaon News Feed",
+      "handle": "@khabargaon_news",
+      "timestamp": "2026-06-24T10:30:00.000Z",
+      "content": "भारत पर टैरिफ को लेकर डोनाल्ड ट्रंप प्रशासन के बीच ही मतभेद पनपने लगे थे। ट्रंप का मानना था कि भारत ने अमेरिकी वस्तुओं पर भारी भरकर टैरिफ लगा रखा है। मगर आंकड़े उनकी सोच से भी कम थे। यही कारण था कि ट्रंप यह सच्चाई मनाने को तैयार नहीं थे।#USA #Trump",
+      "likes": "0",
+      "retweets": "0",
+      "tweet_link": "https://x.com/khabargaon_news/status/2069729747542945942",
+      "sentiment": "oppose",
+      "topic": "election",
+      "summary": "One tweet about Trump suggests that the U.S. is considering a trade war with China, which would hurt American jobs and economic growth.",
+      "reason": "The tweet discusses the potential impact of a trade war on U.S. jobs and economy, indicating opposition to such a situation."
+    },
+    {
+      "name": "Newsom or Bust! ٩(๑❛ᴗ❛๑)۶",
+      "handle": "@SassyDem",
+      "timestamp": "2026-06-24T10:27:25.000Z",
+      "content": "Liberalism has not \"failed\" in #NYC or anywhere else you #Trump humping troglodyte. In fact, it's ppl's repulsion of YOU DUMB F*CKS that pushed voters to the fringe #Communist #left in the first place. Do society a favor & DIAF dipshit",
+      "likes": "0",
+      "retweets": "1",
+      "tweet_link": "https://x.com/SassyDem/status/2069729097987641717",
+      "sentiment": "support",
+      "topic": "election",
+      "summary": "Liberalism has not failed in #NYC or elsewhere, but rather, it's the people who resist you and anyone else who doesn't understand your garbage that have pushed voters to the extreme left. This is a classic case of social polarization where the majority is divided by their aversion to your toxic rhetoric.",
+      "reason": "The tweet discusses how liberal ideologies fail in specific locations while being repelled by people who don't get it, leading to social polarization."
+    }
+  ]
+}
